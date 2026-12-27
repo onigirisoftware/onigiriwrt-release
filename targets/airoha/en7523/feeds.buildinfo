@@ -1,0 +1,6 @@
+src-git packages https://github.com/openwrt/packages.git^1a9236cf3149dbd308e57f2f10d9bd85db688ffd
+src-git luci https://github.com/openwrt/luci.git^6458a87574ae38f44feb77adb77d294dd7e8ec41
+src-git routing https://github.com/openwrt/routing.git^519acc39b13a55272937b13dee6c837c9dba1a8d
+src-git telephony https://github.com/openwrt/telephony.git^06feffc2c154993f555b43756ef7db6dd7e58225
+src-git video https://github.com/openwrt/video.git^dcc17f1e849233246aac8f3233e0a2e04213f993
+src-git onigiri_extra https://github.com/onigirisoftware/onigiri-extra.git^7a6aaa24206dec9921abefbdf562f9e8e0aca14d
